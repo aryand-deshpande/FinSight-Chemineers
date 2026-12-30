@@ -1,0 +1,151 @@
+## BLOCK id=consolidated_balance_sheet | source_lines=25832-25894 | printed_page_inferred=403 | statement=balance_sheet | scope=consolidated | desc=Consolidated Balance Sheet
+Consolidated Balance Sheet
+as at March 31, 2026
+Corporate Identification Number: L24110GJ1970PLC001735
+₹ in Crores
+Notes As at 
+March 31, 2026
+As at 
+March 31, 2025
+I. ASSETS
+Non-Current Assets
+(a) Property, Plant and Equipment 2 3,209.93 2,400.20 
+(b) Capital Work-in-Progress 2 1,828.19 1,649.05 
+(c) Goodwill 2.66 2.66 
+(d) Intangible Assets 3 56.95 54.37 
+(e) Financial Assets
+Investments 4 18.15 2.98 
+Loans 5 2.70 1.96 
+Other Financial Assets 6 21.55 15.52 
+(f) Non-Current Tax Assets (Net) 7 1.96 0.40 
+(g) Deferred Tax Assets 8 27.33 11.65 
+(h) Other Non-Current Assets 9 441.88 281.77 
+Total Non-Current Assets 5,611.30 4,420.56 
+Current Assets
+(a) Inventories 10 862.30 926.40 
+(b) Financial Assets
+Investments 11 195.13 507.91 
+Trade Receivables 12 1,505.56 1,273.81 
+Cash and Cash Equivalents 13 243.14 179.41 
+Bank Balances Other than Cash and Cash Equivalents above 14 25.87 227.15 
+Loans 5 1.23 1.74 
+Other Financial Assets 15 66.65 18.56 
+(c) Current Tax Assets (Net) 16 0.12 - (d) Other Current Assets 17 169.38 162.13 
+Total Current Assets 3,069.38 3,297.11 
+TOTAL ASSETS 8,680.68 7,717.67 
+II. EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital 18 27.28 27.28 
+(b) Other Equity 19 5,809.55 5,361.39 
+(c) Non-Controlling Interest 32.45 35.99 
+Total Equity 5,869.28 5,424.66 
+Liabilities
+Non-Current Liabilities
+(a) Financial Liabilities
+Borrowings 20 1,134.83 1,025.71 
+Lease Liabilities 44 100.92 88.60 
+(b) Provisions 21 50.18 43.16 
+(c) Deferred Tax Liabilities (Net) 22 246.73 212.78 
+Total Non-Current Liabilities 1,532.66 1,370.25 
+Current Liabilities
+(a) Financial Liabilities
+Borrowings 23 392.99 144.82 
+Lease Liabilities 44 8.98 7.88 
+Trade Payables
+Total outstanding dues of
+a) Micro Enterprises and Small Enterprises 24 60.45 64.92 
+b) creditors other than Micro Enterprises and Small Enterprises 24 473.66 456.85 
+Other Financial Liabilities 25 239.01 184.64 
+(b) Other Current Liabilities 26 64.18 32.20 
+(c) Provisions 21 24.89 18.88 
+(d) Current Tax Liabilities (Net) 27 14.58 12.57 
+Total Current Liabilities 1,278.74 922.76 
+Total Liabilities 2,811.40 2,293.01 
+TOTAL EQUITY AND LIABILITIES 8,680.68 7,717.67 
+## END
+## BLOCK id=consolidated_pnl | source_lines=25924-25951 | printed_page_inferred=404 | statement=profit_and_loss | scope=consolidated | desc=Consolidated Statement of Profit and Loss (to PAT)
+Consolidated Statement of Profit and Loss
+for the Year ended March 31, 2026
+Corporate Identification Number: L24110GJ1970PLC001735
+₹ in Crores 
+Notes For the year ended 
+March 31, 2026
+For the year ended 
+March 31, 2025
+I. Revenue from Operations 28 7,887.07 8,281.93 
+II. Other Income 29 59.87 83.86 
+III. Total Income (I+II) 7,946.94 8,365.79 
+IV. Expenses:
+(a) Cost of Materials Consumed 30 5,324.47 5,681.16 
+(b) Purchases of Stock-in-Trade 273.69 131.63 
+(c) Changes in Inventories of Finished Goods, Work-in-Progress and Stock-inTrade31 (55.25) (24.90) 
+(d) Employee Benefits Expense 32 423.18 392.15 
+(e) Power & Fuel Expenses 33 447.17 463.52 
+(f) Finance Costs 34 46.02 27.50 
+(g) Depreciation and Amortisation Expense 35 224.64 195.37 
+(h) Other Expenses 36 493.09 546.61 
+Total Expenses (IV) 7,177.01 7,413.04 
+V. Profit before Exceptional Items and Tax (III-IV) 769.93 952.75 
+VI. Exceptional Items 49 12.84 - 
+VII. Profit before tax (V-VI) 757.09 952.75 
+VIII. Tax Expense:
+(a) Current Tax 190.71 228.33 
+(b) Deferred Tax 15.72 27.05 
+IX. Profit for the Year (VII-VIII) 550.66 697.37 
+## END
+## BLOCK id=consolidated_note19_other_equity | source_lines=27272-27288 | printed_page_inferred=430 | statement=note_19_other_equity | scope=consolidated | desc=Consolidated Note 19 Other Equity
+Shri Maulik D. Mehta 1,31,300 0.10 1,31,300 0.10 0.00%
+19. OTHER EQUITY
+₹ in Crores
+As at 
+March 31, 2026
+As at 
+March 31, 2025
+Reserves & Surplus
+(a) Retained Earnings 5,278.10 4,827.13 
+(b) General Reserve 98.90 98.90 
+(c) Capital Reserve 0.71 0.71 
+(d) Capital Redemption Reserve 0.15 0.15 
+(e) Securities Premium 434.17 434.17 
+Reserves representing Unrealised Gains/(Losses)
+(f) Equity instruments through other comprehensive income 1.78 0.77 
+(g) Foreign currency translation reserve (4.26) (0.44) 
+Total 5,809.55 5,361.39 
+## END
+## BLOCK id=consolidated_ratio_disclosure | source_lines=28096-28105 | printed_page_inferred=446 | statement=ratio_disclosure | scope=consolidated | desc=Consolidated Note 41 Interest Coverage Ratio table
+Total Borrowings as % of Total Equity 26.03% 21.58%
+The Interest Coverage Ratio for the reporting period was as follows
+₹ in Crores
+For the year ended 
+March 31, 2026
+For the year ended 
+March 31, 2025
+EBITDA (excluding other income & exceptional item) 973.09 1,087.51 
+Finance Cost (excluding interest on lease) 38.39 23.25 
+Interest Coverage Ratio 25.35 46.77 
+## END
+## BLOCK id=standalone_ratio_disclosure | source_lines=24818-24827 | printed_page_inferred=382 | statement=ratio_disclosure | scope=standalone | desc=Standalone Interest Coverage Ratio table
+Total Borrowings as % of Total Equity 0.40% 0.60%
+The Interest Coverage Ratio for the reporting year was as follows
+₹ in Crores
+For the year 
+March 31, 2026
+For the year 
+March 31, 2025
+EBITDA (excluding other income & exceptional item) 219.97 288.93 
+Finance Cost (excluding interest on lease) 0.47 0.71 
+Interest Coverage Ratio 468.02 406.94 
+## END
+## BLOCK id=narrative_mdna | source_lines=3877-3880 | printed_page_inferred=73 | statement=narrative | scope=consolidated | desc=Narrative: reported EBITDA and margin
+The Company delivered EBITDA of ₹ 1,041 Crores, representing 
+an EBITDA margin of approximately 13.1%. Profit Before Tax 
+stood at ₹ 770 Crores, while Profit After Tax for the year was 
+₹ 551 Crores.
+## END
+## BLOCK id=credit_rating_disclosure | source_lines=21588-21592 | printed_page_inferred=319 | statement=credit_rating | scope=company | desc=Credit ratings for bank loan facilities
+(18) List of all credit ratings obtained by the entity 
+along with any revisions thereto during the
+relevant Financial Year for Bank Loan facilities
+Long Term Rating: [ICRA]AA (pronounced ICRA double A) (Stable)
+Short Term Rating: [ICRA]A1+ (pronounced ICRA A one plus)
+## END
