@@ -1,0 +1,3 @@
+extractor,n_gold_fields,answered,correct,wrong_answers,no_answer,silent_errors,coverage,accuracy_overall,accuracy_on_answered,silent_error_rate_on_answered,cohens_kappa
+robust_extractor,42,42,42,0,0,0,1.0,1.0,1.0,0.0,not computed: only one annotator (annotator_1) available
+naive_baseline,42,30,26,4,12,4,0.7142857142857143,0.6190476190476191,0.8666666666666667,0.13333333333333333,not computed: only one annotator (annotator_1) available
